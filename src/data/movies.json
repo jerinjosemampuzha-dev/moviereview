@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Drishyam", "year": 2021, "poster": "drishyam.jpg" },
+  { "id": 2, "name": "Premalu", "year": 2024, "poster": "premalu.jpg" },
+  { "id": 3, "name": "Ayyappanum Koshiyum", "year": 2020, "poster": "ayyappanum koshiyum.jpg" },
+  { "id": 4, "name": "Hridayam", "year": 2022, "poster": "Hridayam.jpg" },
+  { "id": 5, "name": "2018", "year": 2023, "poster": "2018.jpg" }
+]
